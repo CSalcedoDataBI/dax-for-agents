@@ -332,6 +332,8 @@ to say *functions*, not *examples*. A bare `examples` noun would read "three exa
 function" as a claim that the library holds three, and a gate that cries wolf on correct prose
 is a gate someone switches off.
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/dax-for-agents/issues/new/choose) or [start a discussion](https://github.com/CSalcedoDataBI/dax-for-agents/discussions). Spanish is welcome too.
+
 ## Licensing
 
 | What | Licence |
